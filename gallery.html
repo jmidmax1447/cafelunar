@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse photos of Café Lunar's cozy interior, signature drinks, and late-night atmosphere.">
+  <title>Gallery | Café Lunar</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-gallery">
+  <!-- Navigation -->
+  <nav class="navbar scrolled">
+    <a href="index.html" class="nav-logo">
+      <span class="moon-icon">☾</span>
+      Café Lunar
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content" style="margin-top: var(--nav-height);">
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="page-hero-stars"></div>
+      <div class="container">
+        <span class="page-hero-icon">📸</span>
+        <h1>Gallery</h1>
+        <p class="page-hero-subtitle">A glimpse into our world after dark</p>
+      </div>
+    </section>
+
+    <!-- Gallery Grid Section -->
+    <section class="section fade-section" id="galleryGrid">
+      <div class="container">
+        <div class="gallery-filter">
+          <button class="gallery-filter-btn active" data-filter="all">All</button>
+          <button class="gallery-filter-btn" data-filter="drinks">Drinks</button>
+          <button class="gallery-filter-btn" data-filter="food">Food</button>
+          <button class="gallery-filter-btn" data-filter="interior">Interior</button>
+        </div>
+
+        <div class="gallery-mosaic">
+          <!-- Item 1: Interior - Large -->
+          <div class="gallery-card gallery-card--large" data-category="interior">
+            <div class="gallery-card-inner">
+              <img src="images/cafelunar.png" alt="Café Lunar main seating area with ambient lighting and constellation ceiling" class="gallery-card-image">
+              <div class="gallery-card-overlay">
+                <div class="gallery-card-sparkles">
+                  <span class="sparkle sparkle-1">✦</span>
+                  <span class="sparkle sparkle-2">✧</span>
+                  <span class="sparkle sparkle-3">✦</span>
+                </div>
+                <h3>The Night Lounge</h3>
+                <p>Our main seating area under the constellation ceiling</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Drink -->
+          <div class="gallery-card" data-category="drinks">
+            <div class="gallery-card-inner">
+              <img src="images/drink.png" alt="Comet-trail Coffee with caramel swirls and sparkling sugar dust" class="gallery-card-image">
+              <div class="gallery-card-overlay">
+                <div class="gallery-card-sparkles">
+                  <span class="sparkle sparkle-1">✦</span>
+                  <span class="sparkle sparkle-2">✧</span>
+                  <span class="sparkle sparkle-3">✦</span>
+                </div>
+                <h3>Comet-trail Coffee</h3>
+                <p>Dark roast with cosmic sugar dust</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: Pastry -->
+          <div class="gallery-card" data-category="food">
+            <div class="gallery-card-inner">
+              <img src="images/pastry.jpg" alt="Waning Croissant golden flaky crescent moon shaped pastry" class="gallery-card-image">
+              <div class="gallery-card-overlay">
+                <div class="gallery-card-sparkles">
+                  <span class="sparkle sparkle-1">✦</span>
+                  <span class="sparkle sparkle-2">✧</span>
+                  <span class="sparkle sparkle-3">✦</span>
+                </div>
+                <h3>Waning Croissant</h3>
+                <p>Buttery crescent moon pastry</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4: Drink -->
+          <div class="gallery-card" data-category="drinks">
+            <div class="gallery-card-inner">
+              <img src="images/special.jpg" alt="Shooting Star Sipper espresso drink with chocolate stars and whipped cream" class="gallery-card-image">
+              <div class="gallery-card-overlay">
+                <div class="gallery-card-sparkles">
+                  <span class="sparkle sparkle-1">✦</span>
+                  <span class="sparkle sparkle-2">✧</span>
+                  <span class="sparkle sparkle-3">✦</span>
+                </div>
+                <h3>Shooting Star Sipper</h3>
+                <p>Espresso with chocolate stars</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5: Interior -->
+          <div class="gallery-card" data-category="interior">
+            <div class="gallery-card-inner">
+              <img src="images/cafelunar.png" alt="Fiber-optic constellation ceiling with twinkling stars above café tables" class="gallery-card-image">
+              <div class="gallery-card-overlay">
+                <div class="gallery-card-sparkles">
+                  <span class="sparkle sparkle-1">✦</span>
+                  <span class="sparkle sparkle-2">✧</span>
+                  <span class="sparkle sparkle-3">✦</span>
+                </div>
+                <h3>Star Ceiling</h3>
+                <p>Fiber-optic constellations above</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 6: Food - Wide -->
+          <div class="gallery-card gallery-card--wide" data-category="food">
+            <div class="gallery-card-inner">
+              <img src="images/pastry.jpg" alt="Display case filled with freshly baked pastries and celestial treats" class="gallery-card-image">
+              <div class="gallery-card-overlay">
+                <div class="gallery-card-sparkles">
+                  <span class="sparkle sparkle-1">✦</span>
+                  <span class="sparkle sparkle-2">✧</span>
+                  <span class="sparkle sparkle-3">✦</span>
+                </div>
+                <h3>Midnight Treats</h3>
+                <p>Our selection of celestial sweets</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 7: Drink -->
+          <div class="gallery-card" data-category="drinks">
+            <div class="gallery-card-inner">
+              <img src="images/drink.png" alt="Full Moon Latte with vanilla oat milk and shimmering edible silver" class="gallery-card-image">
+              <div class="gallery-card-overlay">
+                <div class="gallery-card-sparkles">
+                  <span class="sparkle sparkle-1">✦</span>
+                  <span class="sparkle sparkle-2">✧</span>
+                  <span class="sparkle sparkle-3">✦</span>
+                </div>
+                <h3>Full Moon Latte</h3>
+                <p>Vanilla oat milk with edible silver</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 8: Interior -->
+          <div class="gallery-card" data-category="interior">
+            <div class="gallery-card-inner">
+              <img src="images/cafe.jpg" alt="Cozy reading nook with plush armchair and warm lamp lighting" class="gallery-card-image">
+              <div class="gallery-card-overlay">
+                <div class="gallery-card-sparkles">
+                  <span class="sparkle sparkle-1">✦</span>
+                  <span class="sparkle sparkle-2">✧</span>
+                  <span class="sparkle sparkle-3">✦</span>
+                </div>
+                <h3>Reading Nook</h3>
+                <p>Perfect spot for late-night pages</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social CTA Section -->
+    <section class="section section--dark fade-section" id="socialCta">
+      <div class="container">
+        <div class="social-card">
+          <div class="social-card-content">
+            <span class="social-icon">📷</span>
+            <h2>Follow Our Journey</h2>
+            <p>See more photos, stay updated on events, and share your own Café Lunar moments with us on social media.</p>
+            <div class="social-links">
+              <a href="#" class="social-link">
+                <span class="social-link-icon">📸</span>
+                <span>@CafeLunar</span>
+              </a>
+              <a href="#" class="social-link">
+                <span class="social-link-icon">🐦</span>
+                <span>@CafeLunar</span>
+              </a>
+            </div>
+            <p class="social-hashtag">Share your visit with <strong>#CafeLunar</strong> <strong>#DrinkUnderTheStars</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section fade-section" id="galleryCta">
+      <div class="container">
+        <div class="gallery-cta">
+          <h2>Experience It In Person</h2>
+          <p>Photos can only capture so much. Come see the magic of Café Lunar for yourself.</p>
+          <div class="gallery-cta-buttons">
+            <a href="contact.html" class="btn btn-primary">Visit Us</a>
+            <a href="menu.html" class="btn btn-secondary">View Menu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">☾ Café Lunar</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Café Lunar. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

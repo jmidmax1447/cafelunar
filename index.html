@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Café Lunar - A moon-themed late-night café serving artisan coffee, teas, and midnight treats under the stars.">
+  <title>Café Lunar | Moon-Themed Late-Night Café</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="moon-icon">☾</span>
+      Café Lunar
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Overlay - Full Screen -->
+  <section class="hero-overlay" id="heroOverlay">
+    <div class="hero-stars"></div>
+    <div class="hero-stars hero-stars--layer2"></div>
+    <div class="hero-stars hero-stars--layer3"></div>
+    <div class="hero-moon"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Café Lunar</h1>
+      <p class="hero-tagline">"Drink under the stars, open late in the night"</p>
+      <a href="menu.html" class="btn btn-primary hero-cta">Explore Menu</a>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll to discover</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- Main Content - Revealed on Scroll -->
+  <main class="main-content" id="mainContent">
+
+    <!-- About Preview Section -->
+    <section class="section fade-section" id="aboutPreview">
+      <div class="container">
+        <div class="about-preview">
+          <span class="section-icon">🌙</span>
+          <h2>Our Story</h2>
+          <p class="about-text">
+            Born under a full moon in 2019, Café Lunar was created for dreamers, night owls, and those who find magic in the quiet hours. Our founders believed that the best conversations happen after midnight—when the world slows down and the stars come out to listen. Here, every cup is crafted with care, every corner invites you to stay a while longer, and the night is always young.
+          </p>
+          <a href="about.html" class="btn btn-secondary">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Menu Section -->
+    <section class="section section--dark fade-section" id="featuredMenu">
+      <div class="container">
+        <div class="section-title">
+          <h2>Featured Delights</h2>
+          <p>Our most beloved creations, inspired by the cosmos</p>
+        </div>
+        <div class="grid grid-3">
+          <!-- Item 1 -->
+          <div class="featured-card featured-card--with-image">
+            <div class="featured-image">
+              <img src="images/drink.png" alt="Comet-trail Coffee - smooth dark roast with caramel and sparkling cosmic sugar dust served in a ceramic mug">
+            </div>
+            <div class="featured-card-content">
+              <h3>Comet-trail Coffee</h3>
+              <p>Smooth dark roast with a hint of caramel, topped with cosmic sugar dust that sparkles like stardust in your cup.</p>
+              <span class="featured-price">$5.50</span>
+            </div>
+          </div>
+          <!-- Item 2 -->
+          <div class="featured-card featured-card--with-image">
+            <div class="featured-image">
+              <img src="images/pastry.jpg" alt="Waning Croissant - golden buttery crescent moon shaped croissant on a dark plate">
+            </div>
+            <div class="featured-card-content">
+              <h3>Waning Croissant</h3>
+              <p>Buttery, flaky croissant shaped like a crescent moon, perfect for a late-night snack or early morning treat.</p>
+              <span class="featured-price">$4.25</span>
+            </div>
+          </div>
+          <!-- Item 3 -->
+          <div class="featured-card featured-card--with-image">
+            <div class="featured-image">
+              <img src="images/special.jpg" alt="Shooting Star Sipper - sparkling espresso drink topped with whipped cream and chocolate star decorations">
+            </div>
+            <div class="featured-card-content">
+              <h3>Shooting Star Sipper</h3>
+              <p>Sweet espresso-based special with vanilla and chocolate stars, a treat that sparkles with every sip.</p>
+              <span class="featured-price">$6.75</span>
+            </div>
+          </div>
+        </div>
+        <div class="section-cta">
+          <a href="menu.html" class="btn btn-primary">View Full Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section fade-section" id="testimonials">
+      <div class="container">
+        <div class="section-title">
+          <h2>What Our Guests Say</h2>
+          <p>Stories from fellow night wanderers</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote>
+              "Café Lunar is my sanctuary. There's something magical about writing code at 2 AM with their Full Moon Latte warming my hands. The atmosphere is unmatched."
+            </blockquote>
+            <div class="testimonial-author">
+              <strong>— Maya Chen</strong>
+              <span>Software Developer</span>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote>
+              "I've traveled the world visiting cafés, and Café Lunar is one of the most unique experiences I've had. The constellation ceiling alone is worth the visit!"
+            </blockquote>
+            <div class="testimonial-author">
+              <strong>— James Rivera</strong>
+              <span>Travel Blogger</span>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote>
+              "My band plays here on Thursday nights. The staff treats us like family, and the Shooting Star Sipper has become our pre-show ritual. Absolute gem of a place."
+            </blockquote>
+            <div class="testimonial-author">
+              <strong>— Luna Ortiz</strong>
+              <span>Musician</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit CTA Section -->
+    <section class="section section--cta fade-section" id="visitCta">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Visit Us Tonight</h2>
+          <p>We're open late, just when you need us most. Come find your place among the stars.</p>
+          <div class="cta-details">
+            <div class="cta-detail">
+              <strong>Location</strong>
+              <span>123 Moonlight Avenue, Downtown</span>
+            </div>
+            <div class="cta-detail">
+              <strong>Hours</strong>
+              <span>Mon-Thu: 4PM-1AM | Fri-Sat: 4PM-3AM</span>
+            </div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Get Directions</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">☾ Café Lunar</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Café Lunar. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
